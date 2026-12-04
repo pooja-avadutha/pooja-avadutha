@@ -5,9 +5,9 @@
  
  
 <p align="center">
-  📚 Developing backend systems using Laravel <br/>
-  ✨ Building cross-platform mobile apps using Flutter <br/>
-  🎯 Interested in real-world application development
+  📚 Developing backend systems using Laravel. <br/>
+  ✨ Building cross-platform mobile apps using Flutter. <br/>
+  🎯 Interested in real-world application development. <br/>
 </p>
  
 <hr/>
@@ -16,8 +16,11 @@
 <h2 align="left">About Me</h2>
  
 <p align="left">
-💻 Actively working on Laravel backend & Flutter apps projects <br/>
-🧠 Passionate about building scalable, user-friendly applications
+💻 Actively working on Laravel backend & Flutter apps projects. <br/>
+🧠 Passionate about building scalable, user-friendly applications. <br/>
+🔌 Interested in REST API development and database architecture. <br/>
+🚀 Continuously improving my backend and full-stack development skills. <br/>
+🎓 Currently pursuing MCA. <br/>
 </p>
  
 <hr/>
@@ -30,14 +33,14 @@
 <!-- Languages -->
 <h4>Programming Languages</h4>
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=dart,php" />
+<img src="https://skillicons.dev/icons?i=php,dart,html,css,js" />
 </a>
 <br/><br/>
  
   <!-- Backend -->
 <h4>Backend & APIs</h4>
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=laravel" />
+<img src="https://skillicons.dev/icons?i=laravel,php" />
 </a>
 <p>
     🔹 <b>RESTful APIs</b> &nbsp;&nbsp; 🔹 <b>JWT Authentication</b> &nbsp;&nbsp; 🔹 <b>MVC Architecture</b>
@@ -104,7 +107,10 @@
  
 <ul>
 <li>Laravel API Optimization</li>
-<li>Advanced System Design and Devops</li>
+<li>Advanced Laravel API Development</li>
+<li>API Optimization and Performance</li>
+<li>Modern Full Stack Development</li>
+<li>DevOps Fundamentals</li>
 </ul>
  
 <hr/>
